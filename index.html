@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>En lille overraskelse til dig</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- REVEAL SCREEN -->
+<section id="reveal-screen">
+  <div class="reveal-inner">
+    <p class="reveal-eyebrow">Til Mor</p>
+    <p class="reveal-message">Kære mor, jeg har en lille overraskelse til dig...</p>
+    <div id="envelope" class="envelope">
+      <div class="envelope-back"></div>
+      <div class="envelope-flap"></div>
+      <div class="envelope-seal">♥</div>
+    </div>
+    <p class="reveal-hint">Tryk på kuverten for at se</p>
+  </div>
+</section>
+
+<!-- CONFETTI CANVAS -->
+<canvas id="confetti-canvas"></canvas>
+
+<!-- MAIN SITE -->
+<main id="main-site" hidden>
+
+  <section class="hero">
+    <div class="hero-flag-stripe"></div>
+    <div class="hero-content">
+      <p class="hero-kicker">Overraskelse!</p>
+      <h1 class="hero-title">Vi skal til <span>Rom</span>!</h1>
+      <p class="hero-subtitle">Rom &nbsp;•&nbsp; Lido di Ostia &nbsp;•&nbsp; 31. august – 7. september 2026</p>
+
+      <div id="countdown" class="countdown">
+        <div class="countdown-box"><span id="cd-days">--</span><small>dage</small></div>
+        <div class="countdown-box"><span id="cd-hours">--</span><small>timer</small></div>
+        <div class="countdown-box"><span id="cd-min">--</span><small>minutter</small></div>
+        <div class="countdown-box"><span id="cd-sec">--</span><small>sekunder</small></div>
+      </div>
+      <p class="hero-note">Snart letter flyet mod Rom ✈️</p>
+    </div>
+  </section>
+
+  <section class="intro">
+    <p>Kære Mor, dette er ikke bare en ferie (som jeg vist også havde lovet) – det er også min måde at sige tak for alt det, du gør og den du er. Du fortjener intet mindre!
+      Jeg har planlagt en uge i Italien, kun til dig (og selvfølgelig lidt for min egen skyld).
+      Jeg glæder mig meget til, at vi skal opleve Rom sammen og få noget afslapning ved havet.
+      Scroll ned og se hele rejsen!</p>
+  </section>
+
+  <section class="timeline-section">
+    <h2 class="section-title">Rejseplanen</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot">✈️</div>
+        <div class="timeline-card">
+          <span class="timeline-date">31. august 2026</span>
+          <h3>Afgang fra København</h3>
+          <p>Ferien starter, i det øjeblik flyet letter fra CPH mod Rom!</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot">🏛️</div>
+        <div class="timeline-card">
+          <span class="timeline-date">31. august – 3. september</span>
+          <h3>Rom</h3>
+          <p>Tre dage i den evige stad, midt i det historiske centrum tæt på Piazza Navona –
+             med Colosseum, Vatikanstaten, Pantheon og meget mere lige om hjørnet.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot">🌊</div>
+        <div class="timeline-card">
+          <span class="timeline-date">3. – 7. september</span>
+          <h3>Lido di Ostia</h3>
+          <p>Herefter går turen til kysten for at slappe af ved havet – lange strandvandringer,
+             gode middage og udsigt til vandet fra lejligheden.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot">🏠</div>
+        <div class="timeline-card">
+          <span class="timeline-date">7. september 2026, om aftenen</span>
+          <h3>Hjemrejse</h3>
+          <p>Hjemrejse til København igen, fyldt med solskin, gode minder og formentlig for meget pasta.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stays-section">
+    <h2 class="section-title">Hvor skal vi bo?</h2>
+    <div class="stay-cards">
+      <div class="stay-card">
+        <img src="assets/images/hotel_rooftop.webp" alt="Tagterrassen på Navona Queen Rooftop">
+        <div class="stay-card-body">
+          <span class="stay-tag">Rom · 31/8 – 3/9</span>
+          <h3>Navona Queen Rooftop</h3>
+          <p>Et charmerende 4-stjernet hotel med panoramisk tagterrasse og udsigt til Peterskirken
+             og den historiske bydel. Ligger få minutters gang fra Pantheon, Trevi-fontænen og Piazza Navona.</p>
+          <a href="https://da.hotels.com/ho435571/navona-queen-rooftop-rom-italien?chkin=2026-08-31&chkout=2026-09-03" target="_blank" rel="noopener">Se hotellet ↗</a>
+        </div>
+      </div>
+      <div class="stay-card">
+        <img src="assets/images/ostia_view.jpg" alt="Udsigten fra Airbnb-lejligheden i Lido di Ostia">
+        <div class="stay-card-body">
+          <span class="stay-tag">Lido di Ostia · 3/9 – 7/9</span>
+          <h3>Airbnb med havudsigt</h3>
+          <p>En hyggelig lejlighed med udsigt til Middelhavet, kun et kort stykke fra strandpromenaden.
+             Det perfekte sted at ånde ud efter dage i Roms travle gader.</p>
+          <a href="https://www.airbnb.dk/rooms/670081899530103812?check_in=2026-09-03&check_out=2026-09-07&adults=2" target="_blank" rel="noopener">Se lejligheden ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery-section">
+    <h2 class="section-title">Det kan vi opleve</h2>
+    <div class="gallery-grid">
+      <div class="gallery-card">
+        <img src="assets/images/colosseum.jpg" alt="Colosseum">
+        <div class="gallery-info"><h3>Colosseum</h3><p>Et af verdens nye syv vidundere – 2.000 år gammel historie under åben himmel.</p></div>
+      </div>
+      <div class="gallery-card">
+        <img src="assets/images/vatican.jpg" alt="Peterskirken, Vatikanstaten">
+        <div class="gallery-info"><h3>Vatikanstaten</h3><p>Peterskirken, Vatikanmuseerne og det Sixtinske Kapel – en verden for sig selv.</p></div>
+      </div>
+      <div class="gallery-card">
+        <img src="assets/images/pantheon.jpg" alt="Pantheon">
+        <div class="gallery-info"><h3>Pantheon</h3><p>Et af de bedst bevarede romerske monumenter, med sit berømte hul i kuplen.</p></div>
+      </div>
+      <div class="gallery-card">
+        <img src="assets/images/trevi.jpg" alt="Trevi-fontænen">
+        <div class="gallery-info"><h3>Trevi-fontænen</h3><p>Husk en mønt over skulderen – sagnet siger, du så vender tilbage til Rom.</p></div>
+      </div>
+      <div class="gallery-card">
+        <img src="assets/images/navona.jpg" alt="Piazza Navona">
+        <div class="gallery-info"><h3>Piazza Navona</h3><p>Lige uden for hoteldøren – gadekunstnere, caféer og barokke fontæner.</p></div>
+      </div>
+      <div class="gallery-card">
+        <img src="assets/images/ostia_antica.jpg" alt="Ostia Antica ruinerne">
+        <div class="gallery-info"><h3>Ostia Antica</h3><p>Antikke havneby-ruiner tæt på Lido di Ostia – som Pompeji, men uden turistkøen.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>Italien &nbsp;•&nbsp; 2026</p>
+  </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
